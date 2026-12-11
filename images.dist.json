@@ -1,0 +1,21 @@
+{
+  "Docker Registry": {
+    "folder": "./registry",
+    "images": [
+      "registry:3",
+      "joxit/docker-registry-ui:2"
+    ]
+  },
+  "dawarich": {
+    "folder": "dawarich",
+    "images": [
+      "redis:8-alpine",
+      "postgis/postgis:17-3.5-alpine",
+      "freikin/dawarich:latest"
+    ],
+    "docker": {
+      "up": ["-f compose.prod.yaml"],
+      "down": ["-f compose.prod.yaml"]
+    }
+  }
+}
